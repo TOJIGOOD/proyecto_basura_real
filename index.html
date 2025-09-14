@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Clasificación de Basura</title>
+    </head>
+        <body>
+        <h1>Detector de basura con Teachable Machine + Micro:bit</h1>
+        <button onclick="init()">Iniciar Cámara</button>
+        <button onclick="conectarMicrobit()">Conectar Micro:bit</button>
+        <div id="webcam-container"></div>
+        <div id="label-container"></div>
+        <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+
+        <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8.4/dist/teachablemachine-image.min.js"></script>
+
+        <script src="script.js"></script>
+    </body>
+</html>
